@@ -993,3 +993,85 @@ textarea.input{min-height:86px;resize:vertical}
 .js .mood-card[data-reveal].is-in,.js .route-card[data-reveal].is-in{opacity:1;transform:none;will-change:auto}
 .mood-card[data-reveal].is-in:hover{transform:translateY(-5px);transition-delay:0s,0s,0s,0s,0s}
 .route-card[data-reveal].is-in:hover{transform:translateY(-4px);transition-delay:0s,0s,0s,0s,0s}
+
+/* skin: profi-lazer */
+/* ПРОФИ ЛАЗЕР — «Тихая клиника»: прата, тонкие двойные линейки, благородные формы */
+body.site-profi-lazer{--radius:10px;--accent-deep:#92354F}
+
+/* шапка */
+body.site-profi-lazer .site-header.is-scrolled{background:rgba(250,242,241,.93);box-shadow:0 1px 0 var(--line-strong)}
+body.site-profi-lazer .btn{border-radius:6px}
+body.site-profi-lazer .btn-ico{border-radius:50%}
+
+/* заголовки секций — двойная линейка */
+body.site-profi-lazer .eyebrow{letter-spacing:.27em;color:var(--accent-deep)}
+body.site-profi-lazer .section-title{letter-spacing:-.005em}
+body.site-profi-lazer .sec-head .section-title::after{content:"";display:block;width:76px;height:5px;margin-top:18px;border-top:1px solid var(--accent-deep);border-bottom:1px solid var(--accent-deep)}
+
+/* герой-клиника: строгие рамки */
+body.site-profi-lazer .hero--clinic .hv-main,
+body.site-profi-lazer .hero--clinic .hv-sm{border-radius:6px;box-shadow:0 0 0 1px var(--line-strong),0 34px 60px -42px rgba(47,27,33,.5)}
+body.site-profi-lazer .hero--clinic .hv-badge{border-radius:6px}
+
+/* бегущая строка — длинная спокойная лента в линейках */
+body.site-profi-lazer .marquee{padding:30px 0;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong)}
+body.site-profi-lazer .mq-t{font-family:var(--font-display);font-weight:400;font-size:clamp(2.3rem,4.8vw,4.4rem);letter-spacing:-.005em}
+body.site-profi-lazer .mq-t--it{font-style:italic;color:var(--accent-deep)}
+body.site-profi-lazer .mq-t--out{-webkit-text-stroke:1px var(--accent-deep);opacity:.78}
+body.site-profi-lazer .mq-chip{width:clamp(46px,5vw,78px);aspect-ratio:3/4;border-radius:999px 999px 12px 12px;border:2px solid var(--line-strong);box-shadow:none}
+body.site-profi-lazer .mq-star{width:clamp(16px,2vw,26px);opacity:.7}
+
+/* услуги — меню с тонкой рамкой */
+body.site-profi-lazer .services .tabs{gap:2px 26px;border-bottom:1px solid var(--line-strong)}
+body.site-profi-lazer .tab{padding:8px 2px 12px;border:0;border-radius:0;background:none;font-family:var(--font-display);font-size:clamp(1rem,1.3vw,1.2rem);font-weight:400;font-style:italic;letter-spacing:0}
+body.site-profi-lazer .tab:hover{transform:none;color:var(--accent-deep);border-color:transparent}
+body.site-profi-lazer .tab.is-active{background:none;color:var(--accent-deep);border-bottom:2px solid var(--accent-deep)}
+body.site-profi-lazer .price-panel.is-active{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,2.4vw,34px);box-shadow:0 40px 80px -66px rgba(47,27,33,.5)}
+body.site-profi-lazer .price-row{padding:13px 2px;border-bottom:1px solid var(--line)}
+body.site-profi-lazer .price-row:hover{padding-left:2px;color:var(--accent-deep)}
+body.site-profi-lazer .pr-price{font-family:var(--font-display);color:var(--ink)}
+
+/* калькулятор — пудровая лента */
+body.site-profi-lazer .calc-section{background:var(--blush);border-radius:30px;width:min(100% - 32px,1320px);margin-inline:auto;padding:clamp(42px,5.4vw,82px) 0}
+body.site-profi-lazer .calc-item{border-radius:10px;background:var(--surface);border-color:var(--line)}
+body.site-profi-lazer .ci-box{border-radius:6px}
+body.site-profi-lazer .calc-card{border-radius:12px}
+
+/* галерея — ровная галерейная развеска */
+body.site-profi-lazer .gal{gap:8px}
+body.site-profi-lazer .gal-item{border-radius:4px}
+body.site-profi-lazer .gal-item:hover img{transform:scale(1.05)}
+
+/* отзывы — цитаты в клиническом стиле */
+body.site-profi-lazer .reviews-section{background:transparent}
+body.site-profi-lazer .review{border-radius:6px;background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--accent-deep)}
+body.site-profi-lazer .review p{font-family:var(--font-display);font-size:20px;line-height:1.45;font-style:italic}
+body.site-profi-lazer .rail-btn{border-radius:4px}
+body.site-profi-lazer .rail-dot{border-radius:2px}
+
+/* FAQ — нумерация и тонкие линейки */
+body.site-profi-lazer .acc{counter-reset:q;border-top:2px solid var(--ink)}
+body.site-profi-lazer .acc-item{counter-increment:q;border-bottom:1px solid var(--line)}
+body.site-profi-lazer .acc-q{justify-content:flex-start;gap:16px;font-family:var(--font-display);font-size:clamp(1.2rem,1.7vw,1.5rem)}
+body.site-profi-lazer .acc-q::before{content:counter(q,decimal-leading-zero);flex:none;margin-top:4px;font-family:var(--font-display);font-size:13px;font-style:italic;color:var(--accent-deep)}
+body.site-profi-lazer .acc-q:hover{padding-left:2px}
+body.site-profi-lazer .acc-ico{margin-left:auto;border:0;border-radius:0;background:transparent}
+body.site-profi-lazer .acc-ico::before,.body.site-profi-lazer .acc-ico::after{background:var(--accent-deep)}
+body.site-profi-lazer .acc-item.is-open .acc-ico{background:transparent;color:var(--accent-deep);transform:none}
+body.site-profi-lazer .faq-aside-note{border-radius:6px;background:var(--surface);border:1px solid var(--line)}
+
+/* запись */
+body.site-profi-lazer .form-card{border-radius:10px;background:var(--surface);border:1px solid var(--line-strong);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+body.site-profi-lazer .input{border-radius:6px;background:#fff}
+body.site-profi-lazer .chip{border-radius:4px}
+body.site-profi-lazer .c-row{border-bottom:1px solid var(--line)}
+
+/* подвал */
+body.site-profi-lazer .site-footer{border-radius:18px 18px 0 0;background:#301A22}
+body.site-profi-lazer .foot-mark{font-family:var(--font-display);font-weight:400;letter-spacing:.02em}
+body.site-profi-lazer .foot-soc a{border-radius:4px}
+
+@media (max-width:640px){
+  body.site-profi-lazer .calc-section{width:100%;border-radius:0}
+  body.site-profi-lazer .marquee{padding:20px 0}
+}
